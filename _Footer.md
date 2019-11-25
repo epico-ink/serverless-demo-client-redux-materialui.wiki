@@ -1,1 +1,0 @@
-![Mangaseed](https://user-images.githubusercontent.com/13563206/69479966-58468800-0e3e-11ea-84bd-1aa78abfb7c6.png)
